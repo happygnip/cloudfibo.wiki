@@ -4,7 +4,8 @@ CloudFibo 提供 Docker Compose 单机部署方案。当前已验证的离线版
 
 ## 部署与下载
 
-- [Docker Compose 离线部署指南](https://github.com/happygnip/cloudfibo/blob/main/docs/DEPLOYMENT.md)
+- [Docker Compose 离线部署指南](https://github.com/happygnip/cloudfibo/wiki/Docker-Compose)
+- [仓库部署文档](https://github.com/happygnip/cloudfibo/blob/main/docs/DEPLOYMENT.md)
 - [部署目录包（tar.gz）](https://cloudfibo-release.oss-cn-beijing.aliyuncs.com/compose/3.5.5/v3.5.5-build.2026121202/cloudfibo-compose-v3.5.5-build.2026121202.tar.gz)
 - [离线镜像包（约 2.6 GiB）](https://cloudfibo-release.oss-cn-beijing.aliyuncs.com/compose/3.5.5/v3.5.5-build.2026121202/cloudfibo-compose-v3.5.5-build.2026121202.tar)
 - [镜像清单](https://cloudfibo-release.oss-cn-beijing.aliyuncs.com/compose/3.5.5/v3.5.5-build.2026121202/cloudfibo-compose-v3.5.5-build.2026121202-images.txt)
